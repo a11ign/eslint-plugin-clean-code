@@ -1,7 +1,7 @@
 name: release
 
 # A MERGE TO `main` THAT CARRIES A CHANGESET RELEASES THE PACKAGE TO npm. This file is a caller of the per-merge release workflow the
-# repositories of this organisation share (`release-per-merge.yml` in a11ign/toolchain), which:
+# repositories of this organisation share (`release-per-merge.yml` in hey-proxie/toolchain), which:
 #   1. waits for `gate` (ci.yml's required check) to have succeeded on the merged sha, and refuses any other ref than `main`;
 #   2. builds the release commit on no branch: the last tag's version and changelog, the released changesets removed, then `changeset version`;
 #   3. publishes it with `changeset publish`, by npm trusted publishing (OIDC, with provenance), from the `npm-publish` environment;
